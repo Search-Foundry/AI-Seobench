@@ -816,5 +816,17 @@
     "similarita_media": 96.05,
     "deviazione_std": 11.13,
     "potenziale": 31217
+  },
+  {
+    "modello": "MISTRAL 5 NANO (low)",
+    "azienda": "Mistral",
+    "costo_euro": 0.01,
+    "true": 283,
+    "false": 42,
+    "total_query": 325,
+    "percent_true": 87.08,
+    "similarita_media": 96.18,
+    "deviazione_std": 10.57,
+    "potenziale": 31259
   }
 ]
