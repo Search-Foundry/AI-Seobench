@@ -828,5 +828,17 @@
     "similarita_media": 96.18,
     "deviazione_std": 10.57,
     "potenziale": 31259
+  },
+  {
+    "modello": "GEMINI 4 NEON (low)",
+    "azienda": "Google",
+    "costo_euro": 1.34,
+    "true": 299,
+    "false": 26,
+    "total_query": 325,
+    "percent_true": 92.0,
+    "similarita_media": 97.5,
+    "deviazione_std": 9.01,
+    "potenziale": 31687
   }
 ]
