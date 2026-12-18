@@ -91,6 +91,8 @@ the archived run is kept as the reference.
 | Date | Model identifier | Reference in `dati.json` | Outcome |
 |---|---|---|---|
 | 2026-08-02 | `deepseek/deepseek-v4-flash-0731` | DEEPSEEK 4 FLASH | Substantially similar to the archived run, ~1% fluctuation. Data not updated. |
+| 2026-12-18 | `mistralai/mistral-5-flash` (reasoning high) | MISTRAL 5 FLASH (low) | similarita_media 96.33 vs 96.05 (low); ~2.4× reasoning tokens, no gain within ~1% fluctuation. A second low run gave 96.40. Data not updated. |
+| 2026-12-18 | `mistralai/mistral-5-nano` (reasoning high) | MISTRAL 5 NANO (low) | similarita_media 95.77 vs 96.18 (low); ~3.9× reasoning tokens, slightly worse (more category errors). A second low run gave 96.38. Data not updated. |
 
 ## Data format (minimum required)
 
