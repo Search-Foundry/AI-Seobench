@@ -804,5 +804,17 @@
     "similarita_media": 97.64,
     "deviazione_std": 8.84,
     "potenziale": 31733
+  },
+  {
+    "modello": "MISTRAL 5 FLASH (low)",
+    "azienda": "Mistral",
+    "costo_euro": 0.02,
+    "true": 284,
+    "false": 41,
+    "total_query": 325,
+    "percent_true": 87.38,
+    "similarita_media": 96.05,
+    "deviazione_std": 11.13,
+    "potenziale": 31217
   }
 ]

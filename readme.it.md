@@ -75,6 +75,14 @@ La dashboard rimane pienamente compatibile con l'apertura diretta del file (`fil
 - Sostituisci il file `dati.json` mantenendo la struttura attesa dalla pagina.
 - Se l'auto-caricamento fallisce o non usi un server, usa il caricamento manuale: pulsante "Carica JSON".
 
+## Cambio del giudice di valutazione (18/12/2026)
+
+I punteggi di similarità (`similarita_media`, `deviazione_std`, `potenziale`) sono assegnati da un LLM giudice che valuta le classificazioni errate rispetto alla ground truth.
+`inception/mercury-2`, il giudice usato finora, è stato dismesso: **i modelli aggiunti dal 18/12/2026 sono valutati da `openai/gpt-6-luna`**. Le righe precedenti mantengono i punteggi di mercury-2.
+
+Prima del cambio, le 46 coppie già valutate da mercury-2 sono state rivalutate da gpt-6-luna e le 7 run più recenti ricalcolate: `similarita_media` varia da −0,04 a +0,23 punti (+0,97 nel caso peggiore), entro la normale fluttuazione tra run (~1%). I conteggi di match esatti (`true`, `false`, `percent_true`) non dipendono dal giudice.
+Avvertenza: differenze di pochi decimi tra modelli valutati da giudici diversi non vanno lette come una classifica.
+
 ## Storico dei controlli
 
 Cronologia delle verifiche (re-check) eseguite su versioni/iterazioni di modelli già presenti nel dataset. Questi controlli **non** aggiornano `dati.json` quando le variazioni rientrano nella fluttuazione normale (~1%);

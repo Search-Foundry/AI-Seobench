@@ -75,6 +75,14 @@ The dashboard remains fully compatible with direct file opening (`file://`) as i
 - Replace the `dati.json` file while keeping the expected structure.
 - If auto-loading fails or you're not using a server, use manual upload: "Load JSON" button.
 
+## Evaluation judge change (2026-12-18)
+
+Similarity scores (`similarita_media`, `deviazione_std`, `potenziale`) are assigned by an LLM judge that rates wrong classifications against the ground truth.
+`inception/mercury-2`, the judge used so far, has been retired, so **models added from 2026-12-18 on are scored by `openai/gpt-6-luna`**. Rows added before that date keep their mercury-2 scores.
+
+Before switching, the 46 pairs previously scored by mercury-2 were re-scored by gpt-6-luna and the 7 most recent runs were recomputed: `similarita_media` moved by −0.04 to +0.23 points (+0.97 in the worst case), within the normal ~1% run-to-run fluctuation. Exact-match counts (`true`, `false`, `percent_true`) do not depend on the judge.
+Caveat: differences of a few tenths of a point between models scored by different judges should not be read as a ranking.
+
 ## Verification log
 
 History of re-checks run on versions/iterations of models already present in the dataset. These checks do **not** update `dati.json` when variations are within normal fluctuation (~1%);
