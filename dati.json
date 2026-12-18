@@ -864,5 +864,29 @@
     "similarita_media": 97.32,
     "deviazione_std": 9.55,
     "potenziale": 31629
+  },
+  {
+    "modello": "INKLING 2 MINI (no-think)",
+    "azienda": "Thinking Machines",
+    "costo_euro": 0.01,
+    "true": 233,
+    "false": 92,
+    "total_query": 325,
+    "percent_true": 71.69,
+    "similarita_media": 92.16,
+    "deviazione_std": 13.43,
+    "potenziale": 29951
+  },
+  {
+    "modello": "INKLING 2 MINI (low)",
+    "azienda": "Thinking Machines",
+    "costo_euro": 0.02,
+    "true": 295,
+    "false": 30,
+    "total_query": 325,
+    "percent_true": 90.77,
+    "similarita_media": 96.68,
+    "deviazione_std": 12.19,
+    "potenziale": 31422
   }
 ]
